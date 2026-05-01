@@ -1,0 +1,25 @@
+{
+  "chief_complaint": "Runny nose, sore throat, mild fever, and fatigue for three days",
+  "vitals": {
+    "bp": "112/70",
+    "hr": 92,
+    "temp_f": 100.1,
+    "spo2": 98
+  },
+  "medications": [
+    { "name": "acetaminophen", "dose": "500 mg", "frequency": "every 6 hours", "route": "oral" }
+  ],
+  "diagnoses": [
+    { "description": "Upper respiratory tract infection, viral", "icd10": "J06.9" }
+  ],
+  "plan": [
+    "Continue acetaminophen 500 mg every 6 hours as needed for fever and discomfort",
+    "Increase fluid intake and rest",
+    "Saline nasal rinse for congestion",
+    "Return if fever exceeds 103°F, ear pain develops, or white patches appear on throat"
+  ],
+  "follow_up": {
+    "interval_days": null,
+    "reason": "Return only if symptoms worsen"
+  }
+}

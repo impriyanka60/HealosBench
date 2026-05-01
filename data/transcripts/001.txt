@@ -1,0 +1,18 @@
+DOCTOR: Good morning. What brings you in today?
+PATIENT: I've been having this chest pain for about two days now. It's kind of tight, right in the middle of my chest.
+DOCTOR: Does it radiate anywhere — arm, jaw, back?
+PATIENT: Not really. It stays in my chest. It gets a bit worse when I take a deep breath.
+DOCTOR: Any shortness of breath, sweating, nausea?
+PATIENT: A little shortness of breath when I climb stairs, but no sweating or nausea.
+DOCTOR: Any recent illness, cough, or fever?
+PATIENT: I had a cold about ten days ago. The chest tightness started a few days after that.
+DOCTOR: Let me check your vitals. Blood pressure is 128/82, heart rate 78, temperature 98.6, oxygen saturation 97 percent.
+DOCTOR: Are you on any medications currently?
+PATIENT: I take ibuprofen 400 mg twice a day for back pain. And a daily aspirin 81 mg.
+DOCTOR: Any allergies?
+PATIENT: Penicillin gives me hives.
+DOCTOR: Based on your exam and the recent illness, this looks like musculoskeletal chest wall pain, likely costochondritis, probably triggered by the viral infection. I don't see signs of cardiac involvement today.
+DOCTOR: I'm going to recommend you continue the ibuprofen for now. Take it with food. I'd also like you to do a deep breathing exercise twice daily.
+DOCTOR: If the pain worsens, you develop shortness of breath at rest, or you feel palpitations, go to the ER right away.
+PATIENT: Got it.
+DOCTOR: Come back in two weeks if it hasn't improved. We can do a chest X-ray at that point.

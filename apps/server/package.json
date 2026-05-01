@@ -1,0 +1,19 @@
+{
+  "name": "@healosbench/server",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts"
+  },
+  "dependencies": {
+    "hono": "^4.7.0",
+    "@hono/node-server": "^1.13.0",
+    "@healosbench/db": "workspace:*",
+    "@healosbench/llm": "workspace:*",
+    "@healosbench/shared": "workspace:*",
+    "ajv": "^8.17.1",
+    "fuse.js": "^7.0.0",
+    "uuid": "^11.0.0",
+    "zod": "^3.23.0"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "healosbench",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "eval": "bun run apps/server/src/cli/eval.ts",
+    "db:push": "cd packages/db && bun run push",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "typescript": "^5.4.0"
+  }
+}

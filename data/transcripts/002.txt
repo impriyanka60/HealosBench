@@ -1,0 +1,14 @@
+DOCTOR: Hi, come on in. How have you been managing since your last visit?
+PATIENT: Pretty well, I think. My blood sugars have been running around 130 to 150 in the mornings, but I slipped up over the holidays.
+DOCTOR: What's your home glucose monitor showing in the evenings?
+PATIENT: Usually around 160 to 180 after dinner.
+DOCTOR: That's a bit high post-prandially. Let's check your vitals. BP is 138/88, heart rate 84, temp 98.2, sats 99 percent.
+DOCTOR: You're on metformin 500 mg twice a day and lisinopril 10 mg once daily, correct?
+PATIENT: Yes, and I started taking atorvastatin 20 mg at night about six weeks ago like you suggested.
+DOCTOR: Good. Your HbA1c came back at 7.8, which is up from 7.2 last time. The post-meal numbers explain it.
+DOCTOR: I want to increase the metformin to 1000 mg twice daily. We'll also talk about timing your larger meals and reducing refined carbs.
+PATIENT: I can do that.
+DOCTOR: Also, given your blood pressure reading today, let's bump the lisinopril to 20 mg daily.
+DOCTOR: I want labs in six weeks — HbA1c, BMP, lipid panel. And come back to see me in three months.
+PATIENT: Okay. Any warning signs I should watch for?
+DOCTOR: Hypoglycemia symptoms — shakiness, sweating, confusion. Also leg swelling or difficulty breathing on the lisinopril. Call us right away.

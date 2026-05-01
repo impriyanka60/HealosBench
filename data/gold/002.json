@@ -1,0 +1,29 @@
+{
+  "chief_complaint": "Diabetes follow-up with elevated post-prandial blood sugars",
+  "vitals": {
+    "bp": "138/88",
+    "hr": 84,
+    "temp_f": 98.2,
+    "spo2": 99
+  },
+  "medications": [
+    { "name": "metformin", "dose": "500 mg", "frequency": "twice daily", "route": "oral" },
+    { "name": "lisinopril", "dose": "10 mg", "frequency": "once daily", "route": "oral" },
+    { "name": "atorvastatin", "dose": "20 mg", "frequency": "once daily at night", "route": "oral" }
+  ],
+  "diagnoses": [
+    { "description": "Type 2 diabetes mellitus, suboptimally controlled", "icd10": "E11.65" },
+    { "description": "Hypertension", "icd10": "I10" }
+  ],
+  "plan": [
+    "Increase metformin to 1000 mg twice daily",
+    "Increase lisinopril to 20 mg daily",
+    "Dietary counseling: reduce refined carbs, time larger meals",
+    "Labs in 6 weeks: HbA1c, BMP, lipid panel",
+    "Monitor for hypoglycemia symptoms and lisinopril side effects"
+  ],
+  "follow_up": {
+    "interval_days": 90,
+    "reason": "Diabetes and hypertension management review"
+  }
+}

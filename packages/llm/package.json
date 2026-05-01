@@ -1,0 +1,11 @@
+{
+  "name": "@healosbench/llm",
+  "version": "1.0.0",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "ajv": "^8.17.1",
+    "@healosbench/shared": "workspace:*"
+  }
+}

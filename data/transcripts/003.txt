@@ -1,0 +1,14 @@
+DOCTOR: Hi there. What's going on today?
+PATIENT: I've had a runny nose, sore throat, and mild fever for three days. I feel exhausted.
+DOCTOR: Any cough?
+PATIENT: A little dry cough, yes. Nothing productive.
+DOCTOR: Ear pain, sinus pressure, rash?
+PATIENT: Some sinus pressure, but no ear pain or rash.
+DOCTOR: Okay. Temperature is 100.1, blood pressure 112/70, heart rate 92, oxygen saturation 98 percent.
+DOCTOR: Any current medications?
+PATIENT: I've been taking acetaminophen 500 mg every six hours for the fever. That's it.
+DOCTOR: Throat looks mildly red, no exudates. Ears clear. Lungs clear to auscultation. This looks like an uncomplicated upper respiratory tract infection, almost certainly viral.
+DOCTOR: Antibiotics aren't going to help here. Keep taking the acetaminophen for comfort, increase your fluids, get plenty of rest. You can add a saline nasal rinse for the congestion.
+PATIENT: How long will it last?
+DOCTOR: Usually seven to ten days total. If you spike a higher fever above 103, develop ear pain, or the sore throat gets much worse with white patches, please come back or call us.
+DOCTOR: Otherwise, give it a week and you should be fine. No formal follow-up needed unless things get worse.

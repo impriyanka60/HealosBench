@@ -1,0 +1,26 @@
+{
+  "chief_complaint": "Chest pain for two days, tight, mid-sternal, worse with deep breathing",
+  "vitals": {
+    "bp": "128/82",
+    "hr": 78,
+    "temp_f": 98.6,
+    "spo2": 97
+  },
+  "medications": [
+    { "name": "ibuprofen", "dose": "400 mg", "frequency": "twice daily", "route": "oral" },
+    { "name": "aspirin", "dose": "81 mg", "frequency": "daily", "route": "oral" }
+  ],
+  "diagnoses": [
+    { "description": "Costochondritis", "icd10": "M94.0" },
+    { "description": "Post-viral musculoskeletal chest wall pain" }
+  ],
+  "plan": [
+    "Continue ibuprofen 400 mg twice daily with food",
+    "Deep breathing exercises twice daily",
+    "Return to ER if pain worsens, shortness of breath at rest, or palpitations"
+  ],
+  "follow_up": {
+    "interval_days": 14,
+    "reason": "Re-evaluate chest pain; chest X-ray if not improved"
+  }
+}
